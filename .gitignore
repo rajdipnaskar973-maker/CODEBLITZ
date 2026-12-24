@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+backend/.pytest_cache/
+**/.pytest_cache/
+
+# Databases & Secrets
+*.db
+codeblitz.db
+.env
+*.env
+!.env.example
+
+# Frontend / Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
